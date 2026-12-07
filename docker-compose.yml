@@ -125,7 +125,7 @@ services:
     labels:
       - "logging=true"
   publisher:
-    image: lblod/reglement-publish-service:5.2.1
+    image: lblod/reglement-publish-service:5.3.0
     links:
       - database:database
     volumes:

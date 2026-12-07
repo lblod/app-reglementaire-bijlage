@@ -1,5 +1,11 @@
 # app-reglementaire-bijlage
 
+## 6.55.0
+
+### Minor Changes
+
+- [#108](https://github.com/lblod/app-reglementaire-bijlage/pull/108) [`048cb7758cb460b2c329e611793b912e78bb9435`](https://github.com/lblod/app-reglementaire-bijlage/commit/048cb7758cb460b2c329e611793b912e78bb9435) Thanks [@kobemertens](https://github.com/kobemertens)! - Move tags to `gn:TemplateInfo` objects
+
 ## 6.54.2
 
 ### Patch Changes

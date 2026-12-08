@@ -1,5 +1,11 @@
 # app-reglementaire-bijlage
 
+## 6.55.1
+
+### Patch Changes
+
+- [`1632176e4f23699d44f2b8e53751220cd3175b0d`](https://github.com/lblod/app-reglementaire-bijlage/commit/1632176e4f23699d44f2b8e53751220cd3175b0d) Thanks [@abeforgit](https://github.com/abeforgit)! - bump publish service to [5.3.1](https://github.com/lblod/reglement-publish-service/releases/tag/v5.3.1)
+
 ## 6.55.0
 
 ### Minor Changes

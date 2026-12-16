@@ -134,7 +134,7 @@ services:
     labels:
       - "logging=true"
   file:
-    image: semtech/mu-file-service:3.3.0
+    image: semtech/mu-file-service:3.5.3
     restart: always
     links:
       - database:database

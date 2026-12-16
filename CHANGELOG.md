@@ -1,5 +1,11 @@
 # app-reglementaire-bijlage
 
+## 6.55.2
+
+### Patch Changes
+
+- [`b5617b9c86da6622ca93487f647e0a9616b94c2c`](https://github.com/lblod/app-reglementaire-bijlage/commit/b5617b9c86da6622ca93487f647e0a9616b94c2c) Thanks [@abeforgit](https://github.com/abeforgit)! - Bump file service to 3.5.3
+
 ## 6.55.1
 
 ### Patch Changes
